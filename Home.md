@@ -42,11 +42,11 @@ strides	Tuple of bytes to step in each dimension when traversing an array.
 
 Example1:
 
->>> a = np.matrix('1 2; 3 4')
->>> print(a)
+> a = np.matrix('1 2; 3 4')
+> print(a)
 [[1 2]
  [3 4]]
 
->>> np.matrix([[1, 2], [3, 4]])
+> np.matrix([[1, 2], [3, 4]])
 matrix([[1, 2],
         [3, 4]])
